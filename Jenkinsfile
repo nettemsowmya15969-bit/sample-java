@@ -3,9 +3,9 @@ pipeline {
     agent any
 
     stages {
-        stage('Hello World') {
+        stage('Git') {
             steps {
-                bat 'echo Hello World'
+                bat 'echo Hello sowmya from feature branch'
             }
         }
     }
