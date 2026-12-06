@@ -1,2 +1,2 @@
 # sample-java
-sample-java project
+sample-java project for practice
